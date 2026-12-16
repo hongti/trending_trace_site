@@ -5,6 +5,10 @@
       "label": "Daily",
       "dates": [
         {
+          "date": "2026-12-16",
+          "path": "trending/2026-12-16-daily.md"
+        },
+        {
           "date": "2026-12-15",
           "path": "trending/2026-12-15-daily.md"
         },
@@ -602,6 +606,10 @@
       "section": "arxiv",
       "label": "arXiv 论文",
       "dates": [
+        {
+          "date": "2026-12-16",
+          "path": "arxiv/2026-12-16-arxiv.md"
+        },
         {
           "date": "2026-12-15",
           "path": "arxiv/2026-12-15-arxiv.md"
@@ -1246,7 +1254,7 @@
       "dates": [
         {
           "date": "2026-12-16",
-          "path": "projects/2026-12-15T19-48-vllm-project-vllm.md"
+          "path": "projects/2026-12-16T11-55-vllm-project-vllm.md"
         },
         {
           "date": "2026-12-14",
@@ -1848,7 +1856,7 @@
       "dates": [
         {
           "date": "2026-12-16",
-          "path": "projects/2026-12-15T19-48-vllm-project-vllm-ascend.md"
+          "path": "projects/2026-12-16T11-55-vllm-project-vllm-ascend.md"
         },
         {
           "date": "2026-12-14",
@@ -2450,7 +2458,7 @@
       "dates": [
         {
           "date": "2026-12-16",
-          "path": "projects/2026-12-15T19-47-verl-project-verl.md"
+          "path": "projects/2026-12-16T11-54-verl-project-verl.md"
         },
         {
           "date": "2026-12-14",
@@ -3052,7 +3060,7 @@
       "dates": [
         {
           "date": "2026-12-16",
-          "path": "projects/2026-12-15T19-47-verl-project-verl-recipe.md"
+          "path": "projects/2026-12-16T11-54-verl-project-verl-recipe.md"
         },
         {
           "date": "2026-12-14",
