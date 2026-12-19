@@ -2,13 +2,13 @@
   - [简介](/README.md)
 
 - **Trending**
-  - [Daily](trending/2026-12-18-daily.md)
+  - [Daily](trending/2026-12-19-daily.md)
 
 - **arXiv 论文**
-  - [Daily](arxiv/2026-12-18-arxiv.md)
+  - [Daily](arxiv/2026-12-19-arxiv.md)
 
 - **项目动态**
-  - [vllm-project/vllm](projects/2026-12-18T05-49-vllm-project-vllm.md)
-  - [vllm-project/vllm-ascend](projects/2026-12-18T05-49-vllm-project-vllm-ascend.md)
-  - [verl-project/verl](projects/2026-12-18T05-48-verl-project-verl.md)
-  - [verl-project/verl-recipe](projects/2026-12-18T05-48-verl-project-verl-recipe.md)
+  - [vllm-project/vllm](projects/2026-12-19T05-39-vllm-project-vllm.md)
+  - [vllm-project/vllm-ascend](projects/2026-12-19T05-39-vllm-project-vllm-ascend.md)
+  - [verl-project/verl](projects/2026-12-19T05-38-verl-project-verl.md)
+  - [verl-project/verl-recipe](projects/2026-12-19T05-38-verl-project-verl-recipe.md)
