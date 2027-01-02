@@ -5,7 +5,7 @@
   - [Daily](trending/2026-12-30-daily.md)
 
 - **arXiv 论文**
-  - [Daily](arxiv/2027-01-01-arxiv.md)
+  - [Daily](arxiv/2027-01-02-arxiv.md)
 
 - **项目动态**
   - [vllm-project/vllm-ascend](projects/2026-12-30T07-04-vllm-project-vllm-ascend.md)
